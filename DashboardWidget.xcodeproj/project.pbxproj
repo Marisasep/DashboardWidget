@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		41B5D273CC57D0045BF6A1F9 /* SystemMonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B38B957C4BC9E6932B3CC2D /* SystemMonitorView.swift */; };
+		43E11204AA7FDC6DC852992C /* ClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 473F2E3F0396C1CA82F16665 /* ClockView.swift */; };
+		4E61360C9CEBE0E622004C1F /* WidgetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FC03D9C734E74A38F9F494D /* WidgetModels.swift */; };
+		5AF8195CB21A186A8096A0BA /* DashboardWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F05FEA1BA20420F52D732761 /* DashboardWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		61ABB891900424FCC32DDEF9 /* PowerSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA3A0C0E462C0870480372AB /* PowerSource.swift */; };
+		64AA04FCB6B03827D7CED5A9 /* DashboardWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDAC3642ECBEAF04D9726D5C /* DashboardWidgetBundle.swift */; };
+		9747C3AAC3B522B77B6C4470 /* BatteryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 984907AE5BAC61C3BD7CF532 /* BatteryView.swift */; };
+		B0D6594AFFBE1AF9BE25C709 /* GitHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E98FF1524B4A747AB0BC9E9 /* GitHubView.swift */; };
+		B975C64863F6CB909D96E0C8 /* DashboardProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EDC9A696D5C3B64944EF962 /* DashboardProvider.swift */; };
+		DC51A016A3063CAE0C898AE4 /* DashboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03DC12F4BF28E0804129D185 /* DashboardApp.swift */; };
+		E3B4136C1D4BE6C3C6A945F7 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0D79ECD2B64B894095CA84 /* CalendarView.swift */; };
+		E72F824E850E4A27A840EB85 /* GlassStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 503C2F62BE3190C1E12F2097 /* GlassStyle.swift */; };
+		EEF4BAA8E0C6365853FE4824 /* DashboardWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FACB64EC5E59602E69AE926E /* DashboardWidgetView.swift */; };
+		FE5D67ACDCBC945231F52EED /* SystemMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C95046B4A7A9AD500C9446 /* SystemMonitor.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0ACAC8E49F81A45E24DEAA8A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E0E0FD3CE19D665B8AE161AE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8832D5E5770DA3D6197CA0D3;
+			remoteInfo = DashboardWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9ECEF18A0D2689B42DF183A1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5AF8195CB21A186A8096A0BA /* DashboardWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03DC12F4BF28E0804129D185 /* DashboardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardApp.swift; sourceTree = "<group>"; };
+		1E98FF1524B4A747AB0BC9E9 /* GitHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHubView.swift; sourceTree = "<group>"; };
+		3EDC9A696D5C3B64944EF962 /* DashboardProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardProvider.swift; sourceTree = "<group>"; };
+		473F2E3F0396C1CA82F16665 /* ClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockView.swift; sourceTree = "<group>"; };
+		503C2F62BE3190C1E12F2097 /* GlassStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassStyle.swift; sourceTree = "<group>"; };
+		7FC03D9C734E74A38F9F494D /* WidgetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetModels.swift; sourceTree = "<group>"; };
+		85C95046B4A7A9AD500C9446 /* SystemMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitor.swift; sourceTree = "<group>"; };
+		97DC1A8351C189148054D38E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		984907AE5BAC61C3BD7CF532 /* BatteryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryView.swift; sourceTree = "<group>"; };
+		9B38B957C4BC9E6932B3CC2D /* SystemMonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitorView.swift; sourceTree = "<group>"; };
+		9C2377DB4F4E6216A8E58B3A /* DashboardWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DashboardWidget.entitlements; sourceTree = "<group>"; };
+		AA3A0C0E462C0870480372AB /* PowerSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerSource.swift; sourceTree = "<group>"; };
+		BB0D79ECD2B64B894095CA84 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		DDAC3642ECBEAF04D9726D5C /* DashboardWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardWidgetBundle.swift; sourceTree = "<group>"; };
+		F05FEA1BA20420F52D732761 /* DashboardWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DashboardWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F70096065909CA400E7EB429 /* DashboardApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DashboardApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FACB64EC5E59602E69AE926E /* DashboardWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardWidgetView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		665B14D1C49459E0C6E11372 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				984907AE5BAC61C3BD7CF532 /* BatteryView.swift */,
+				BB0D79ECD2B64B894095CA84 /* CalendarView.swift */,
+				473F2E3F0396C1CA82F16665 /* ClockView.swift */,
+				FACB64EC5E59602E69AE926E /* DashboardWidgetView.swift */,
+				1E98FF1524B4A747AB0BC9E9 /* GitHubView.swift */,
+				9B38B957C4BC9E6932B3CC2D /* SystemMonitorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6E0CE690D284A707E22512EF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F70096065909CA400E7EB429 /* DashboardApp.app */,
+				F05FEA1BA20420F52D732761 /* DashboardWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8236B9FEC6C44DE2FC01326D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7FC03D9C734E74A38F9F494D /* WidgetModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		99461736EBA0084BE6635B32 = {
+			isa = PBXGroup;
+			children = (
+				E3B68C290C6E44DB731DBA1D /* App */,
+				DCC5B04EC334644BAF1BB9C3 /* Widget */,
+				6E0CE690D284A707E22512EF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B24A9D4943C1CE1B81EA46E6 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				3EDC9A696D5C3B64944EF962 /* DashboardProvider.swift */,
+				AA3A0C0E462C0870480372AB /* PowerSource.swift */,
+				85C95046B4A7A9AD500C9446 /* SystemMonitor.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		DCC5B04EC334644BAF1BB9C3 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				9C2377DB4F4E6216A8E58B3A /* DashboardWidget.entitlements */,
+				DDAC3642ECBEAF04D9726D5C /* DashboardWidgetBundle.swift */,
+				97DC1A8351C189148054D38E /* Info.plist */,
+				8236B9FEC6C44DE2FC01326D /* Models */,
+				B24A9D4943C1CE1B81EA46E6 /* Providers */,
+				F702D9A62169717FD7572E9A /* Styles */,
+				665B14D1C49459E0C6E11372 /* Views */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		E3B68C290C6E44DB731DBA1D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				03DC12F4BF28E0804129D185 /* DashboardApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F702D9A62169717FD7572E9A /* Styles */ = {
+			isa = PBXGroup;
+			children = (
+				503C2F62BE3190C1E12F2097 /* GlassStyle.swift */,
+			);
+			path = Styles;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8832D5E5770DA3D6197CA0D3 /* DashboardWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA874678EDD41BF7D87D2CA8 /* Build configuration list for PBXNativeTarget "DashboardWidgetExtension" */;
+			buildPhases = (
+				92B14D61D820000AF9DB4E69 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DashboardWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = DashboardWidgetExtension;
+			productReference = F05FEA1BA20420F52D732761 /* DashboardWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CD4A79C3D25B618538798298 /* DashboardApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04113AC0468B5204DEAF7A53 /* Build configuration list for PBXNativeTarget "DashboardApp" */;
+			buildPhases = (
+				74F87A34E1D34BC99CCDFE07 /* Sources */,
+				9ECEF18A0D2689B42DF183A1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8BBCAAB992EADEC7E63AF92E /* PBXTargetDependency */,
+			);
+			name = DashboardApp;
+			packageProductDependencies = (
+			);
+			productName = DashboardApp;
+			productReference = F70096065909CA400E7EB429 /* DashboardApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E0E0FD3CE19D665B8AE161AE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8832D5E5770DA3D6197CA0D3 = {
+						ProvisioningStyle = Automatic;
+					};
+					CD4A79C3D25B618538798298 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EBD02748055A1EC0DCDBF420 /* Build configuration list for PBXProject "DashboardWidget" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 99461736EBA0084BE6635B32;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6E0CE690D284A707E22512EF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CD4A79C3D25B618538798298 /* DashboardApp */,
+				8832D5E5770DA3D6197CA0D3 /* DashboardWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		74F87A34E1D34BC99CCDFE07 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC51A016A3063CAE0C898AE4 /* DashboardApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		92B14D61D820000AF9DB4E69 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9747C3AAC3B522B77B6C4470 /* BatteryView.swift in Sources */,
+				E3B4136C1D4BE6C3C6A945F7 /* CalendarView.swift in Sources */,
+				43E11204AA7FDC6DC852992C /* ClockView.swift in Sources */,
+				B975C64863F6CB909D96E0C8 /* DashboardProvider.swift in Sources */,
+				64AA04FCB6B03827D7CED5A9 /* DashboardWidgetBundle.swift in Sources */,
+				EEF4BAA8E0C6365853FE4824 /* DashboardWidgetView.swift in Sources */,
+				B0D6594AFFBE1AF9BE25C709 /* GitHubView.swift in Sources */,
+				E72F824E850E4A27A840EB85 /* GlassStyle.swift in Sources */,
+				61ABB891900424FCC32DDEF9 /* PowerSource.swift in Sources */,
+				FE5D67ACDCBC945231F52EED /* SystemMonitor.swift in Sources */,
+				41B5D273CC57D0045BF6A1F9 /* SystemMonitorView.swift in Sources */,
+				4E61360C9CEBE0E622004C1F /* WidgetModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8BBCAAB992EADEC7E63AF92E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8832D5E5770DA3D6197CA0D3 /* DashboardWidgetExtension */;
+			targetProxy = 0ACAC8E49F81A45E24DEAA8A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2A28934B1128909F5B1D2529 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Widget ต้องการเข้าถึงปฏิทินเพื่อแสดงนัดหมาย";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marisa.DashboardWidget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		3BA76893D04E3973C155F8A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/DashboardWidget.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marisa.DashboardWidget.Widget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4B6F5660C043397D85738A4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Widget ต้องการเข้าถึงปฏิทินเพื่อแสดงนัดหมาย";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marisa.DashboardWidget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7D4DE3BA945529F2F99C72DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/DashboardWidget.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.marisa.DashboardWidget.Widget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A72939D090BC4A6FF00C4A9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		AFC36BA6ED7FEEDD6B3BC284 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04113AC0468B5204DEAF7A53 /* Build configuration list for PBXNativeTarget "DashboardApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A28934B1128909F5B1D2529 /* Debug */,
+				4B6F5660C043397D85738A4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EBD02748055A1EC0DCDBF420 /* Build configuration list for PBXProject "DashboardWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A72939D090BC4A6FF00C4A9E /* Debug */,
+				AFC36BA6ED7FEEDD6B3BC284 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA874678EDD41BF7D87D2CA8 /* Build configuration list for PBXNativeTarget "DashboardWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D4DE3BA945529F2F99C72DD /* Debug */,
+				3BA76893D04E3973C155F8A1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E0E0FD3CE19D665B8AE161AE /* Project object */;
+}
